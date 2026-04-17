@@ -1,6 +1,26 @@
 # This .gitignore file should be placed at the root of your Unity project directory
 #
 # Get latest from https://github.com/github/gitignore/blob/main/Unity.gitignore
+
+
+# Custom ignores
+output.txt
+
+# Editors
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python / ROS 2
+__pycache__/
+*.pyc
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+
 #
 .utmp/
 /[Ll]ibrary/
